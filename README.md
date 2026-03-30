@@ -15,9 +15,9 @@ Dashboard phân tích hoạt động kinh doanh của nền tảng thương mạ
 - Total Revenue
 - Average Delivery Time
 - On-time Delivery Rate
-- Dashboard Interaction <a href="https://github.com/ritikbh193/Data-Analytics-with-Excel/blob/main/Dashboard_Image.png">View Dashboard</a>
+- Dashboard Interaction <a href="https://github.com/DNghia11/brazil-ecommerce-dashboard/blob/main/Olist_Brazil.png">View Dashboard</a>
 ## Dashboard
-![Screenshot (495)] 
+<img width="1321" height="749" alt="Olist_Brazil" src="https://github.com/user-attachments/assets/75b6a8c0-f7df-4117-93e7-ad508fd6b657" />
 ## 🚀 Business Recommendations
 - Tối ưu logistics tại khu vực có tỷ lệ giao hàng trễ cao
 - Cải thiện thời gian giao hàng để nâng cao trải nghiệm khách hàng
